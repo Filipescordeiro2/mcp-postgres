@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "postgres": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/home/filipe/Área de trabalho/projeto/MCPs/mcp-postgres",
+        "run",
+        "mcp-postgres"
+      ],
+      "env": {
+        "POSTGRES_HOST": "localhost",
+        "POSTGRES_PORT": "5433",
+        "POSTGRES_DB": "register_app",
+        "POSTGRES_USER": "register",
+        "POSTGRES_PASSWORD": "register_dev_password",
+        "POSTGRES_ALLOW_WRITES": "false",
+        "POSTGRES_ALLOWED_SCHEMAS": "public"
+      }
+    }
+  }
+}
